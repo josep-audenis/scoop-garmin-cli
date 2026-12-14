@@ -1,9 +1,9 @@
-# scoop-bucket
+# scoop-garmin-cli
 
 Scoop manifests for garmin, an unofficial command-line tool for Garmin Connect. Not affiliated with Garmin.
 
 ```
-scoop bucket add garmin https://github.com/josep-audenis/scoop-bucket
+scoop bucket add garmin-cli https://github.com/josep-audenis/scoop-garmin-cli
 scoop install garmincli
 ```
 
