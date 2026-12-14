@@ -1,0 +1,24 @@
+{
+    "version": "0.1.0",
+    "description": "Unofficial command-line tool for your own Garmin Connect data. Not affiliated with Garmin.",
+    "homepage": "https://github.com/josep-audenis/garmin-cli",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/josep-audenis/garmin-cli/releases/download/v0.1.0/garmincli-x86_64-pc-windows-msvc.zip",
+            "hash": "d021847630cf1088af252cef61c6959fd1347177cbded2fc611cac4da234f554"
+        }
+    },
+    "bin": "garmin.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/josep-audenis/garmin-cli/releases/download/v$version/garmincli-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
